@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://n10-auditoria-predespacho-forwarders.vercel.app/sitemap.xml

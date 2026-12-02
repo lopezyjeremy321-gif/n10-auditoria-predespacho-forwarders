@@ -1,0 +1,46 @@
+/* N10 · Auditoría pre-despacho para forwarders. Identidad «formulario de despacho»: casillas numeradas, papel crema, azul aduana, verde de visto bueno. Tokens en 3 capas. */
+@font-face{font-family:"Literata";font-weight:700;font-display:swap;src:url(/fonts/literata-700.woff2) format("woff2")}
+@font-face{font-family:"Rethink Sans";font-weight:400;font-display:swap;src:url(/fonts/rethink-sans-400.woff2) format("woff2")}
+@font-face{font-family:"Rethink Sans";font-weight:700;font-display:swap;src:url(/fonts/rethink-sans-700.woff2) format("woff2")}
+@font-face{font-family:"Kode Mono";font-weight:400;font-display:swap;src:url(/fonts/kode-mono-400.woff2) format("woff2")}
+/* Capa 1 · primitivos */
+:root{--cream-50:#fbf7ee;--cream-0:#ffffff;--cream-200:#e4dccb;--ink-950:#161a22;--ink-600:#4d5361;--blue-950:#14213d;--blue-900:#1c2d52;--blue-600:#2f4f8f;--blue-200:#c9d6f2;
+--green-700:#0b6e4f;--green-300:#6fd9b0;--red-700:#9e1f1f;--red-300:#ff9d9d;--amber-400:#f5b942;--night-950:#0b0f17;--night-900:#121826;--night-800:#1a2233;--night-600:#38425a;
+/* Capa 2 · semántica */
+--bg:var(--cream-50);--surface:var(--cream-0);--surface-2:#f3eddf;--line:var(--cream-200);--text:var(--ink-950);--muted:var(--ink-600);--accent:var(--green-700);--danger:var(--red-700);
+--focus:var(--blue-600);--link:var(--blue-600);--hero-bg:var(--blue-950);--hero-text:#f4f1e8;--hero-muted:#c3cbe0;--hero-accent:var(--amber-400);--box-bg:#fbf7ee;--box-text:var(--blue-950);--box-n:var(--red-700);
+/* Capa 3 · componentes */
+--radius:6px;--wrap:1160px;--btn-bg:var(--amber-400);--btn-text:var(--blue-950)}
+@media (prefers-color-scheme:dark){:root{--bg:var(--night-950);--surface:var(--night-900);--surface-2:var(--night-800);--line:var(--night-600);--text:#eceae4;--muted:#c2c8d6;--accent:var(--green-300);
+--danger:var(--red-300);--focus:var(--amber-400);--link:#a9c3ff;--hero-bg:#080c14}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 "Rethink Sans",system-ui,sans-serif}
+a{color:var(--link)}h1,h2,h3{font-family:"Literata",Georgia,serif;font-weight:700;line-height:1.12;margin:0 0 .5em}h2{font-size:clamp(1.6rem,3.2vw,2.3rem)}h3{font-size:1.2rem}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:16px;top:12px;z-index:9;background:var(--surface);color:var(--text);padding:10px 14px;border-radius:8px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}section{padding:40px 0;border-top:1px solid var(--line)}.lead{max-width:72ch;color:var(--muted)}
+/* Hallmark: un formulario de despacho con casillas numeradas que llevan las cifras reales de la prueba P7 */
+.hallmark{background:var(--hero-bg);color:var(--hero-text)}.hallmark a{color:var(--hero-text)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:var(--wrap);margin:0 auto;padding:20px 16px 0}.tag{font-family:"Kode Mono",monospace;font-size:.85rem}
+.hero{max-width:var(--wrap);margin:0 auto;padding:24px 16px 44px;display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:start}@media (max-width:920px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);max-width:22ch}.hero p{color:var(--hero-muted);max-width:62ch}.acciones{display:flex;flex-wrap:wrap;gap:10px}
+.formulario{background:var(--box-bg);color:var(--box-text);border-radius:4px;padding:14px;border:2px solid var(--blue-200)}
+.hero .form-t{font-family:"Kode Mono",monospace;font-size:.85rem;margin:0 0 10px;color:var(--box-text);border-bottom:2px solid var(--box-text);padding-bottom:6px}
+.casillas{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--box-text)}@media (max-width:480px){.casillas{grid-template-columns:repeat(2,1fr)}}
+.casilla{border:1px solid var(--box-text);padding:8px 10px 10px;display:flex;flex-direction:column;gap:2px;min-height:96px}
+.casilla .n{font:400 .75rem "Kode Mono",monospace;color:var(--box-n)}.casilla b{font:400 1.6rem "Kode Mono",monospace;color:var(--box-text)}.casilla span:last-child{font-size:.8rem;line-height:1.3;color:#3d4454}
+.form-n{font-size:.82rem;margin:10px 0 0;color:#3d4454 !important}.hallmark .formulario a{color:var(--blue-600)}
+.cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:6px;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+.hallmark .cta{color:var(--btn-text)}.cta.sec,.hallmark .cta.sec{background:transparent;color:var(--hero-text);border:1px solid currentColor}
+.pasos{padding-left:22px}.pasos li,.note li{margin-bottom:10px;max-width:78ch}.fuentes{font-size:.9rem;color:var(--muted)}
+.aviso{border-left:5px solid var(--danger);background:var(--surface);padding:12px 16px;max-width:80ch}
+.planes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.plan{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.plan p{margin:0}.plan b{font:400 1.2rem "Kode Mono",monospace}
+.cfg{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:start}@media (max-width:860px){.cfg{grid-template-columns:minmax(0,1fr)}}
+.form-cfg{display:grid;grid-template-columns:1fr 130px;gap:8px 12px;align-items:center}.form-cfg label{font-weight:700;font-size:.95rem}
+@media (max-width:480px){.form-cfg{grid-template-columns:1fr}}
+input{font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--muted);border-radius:6px;padding:8px 10px;width:100%}
+.cfg-out{margin:0;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:var(--radius);padding:16px 18px;display:grid;gap:10px}
+.cfg-out div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.cfg-out dt{color:var(--muted)}.cfg-out dd{margin:0;font:400 1.05rem "Kode Mono",monospace}
+#o-neto{font-size:1.6rem}#o-neto.pos{color:var(--accent)}#o-neto.neg{color:var(--danger)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
+footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}

@@ -1,0 +1,52 @@
+{
+ "fecha": "2026-12-02",
+ "calculadora": {
+  "inicial_neto": "US$324",
+  "caso": "2.000 documentos, 8 min, US$40 por error",
+  "pagina": {
+   "o-mano": "US$2.880",
+   "o-costo": "US$900",
+   "o-neto": "US$7.100",
+   "o-piloto": "0,3 meses"
+  },
+  "python": {
+   "horas_actuales": 266.67,
+   "horas_ahorradas": 160.0,
+   "ahorro_mano": 2880.0,
+   "errores_mes": 160.0,
+   "errores_detectados": 128.0,
+   "ahorro_errores": 5120.0,
+   "costo_servicio": 900.0,
+   "neto_mes": 7100.0,
+   "meses_recuperar_piloto": 0.28
+  }
+ },
+ "casillas_p7": 6,
+ "documentos": {
+  "piloto/PLAN-PILOTO.md": true,
+  "piloto/ACUERDO-CONFIDENCIALIDAD-Y-DATOS.md": true,
+  "piloto/INFORME-FINAL-PLANTILLA.md": true,
+  "ARQUITECTURA-POR-CLIENTE.md": true,
+  "ALIANZA-AGENTE-ADUANAL.md": true,
+  "GUION-DESCUBRIMIENTO.md": true
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 4,
+ "errores_js": [],
+ "movil_sin_scroll_horizontal": true,
+ "pruebas": {
+  "ejecutadas": 7,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "calculadora_igual_que_python": true,
+  "calculadora_reacciona": true,
+  "seis_casillas_p7": true,
+  "documentos_servidos": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ }
+}

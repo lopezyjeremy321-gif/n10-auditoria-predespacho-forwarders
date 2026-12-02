@@ -1,0 +1,11 @@
+{
+ "axe": {
+  "/trade-documents/ light": [],
+  "/es/documentos-comercio/ light": [],
+  "/trade-documents/ dark": [],
+  "/es/documentos-comercio/ dark": []
+ },
+ "movil_sin_scroll_horizontal /trade-documents/": true,
+ "movil_sin_scroll_horizontal /es/documentos-comercio/": true,
+ "axe_total": 0
+}

@@ -1,0 +1,12 @@
+# PENDIENTES · N10 (lo que necesita a Jeremy)
+
+- [ ] **Conseguir un agente aduanal socio** antes de ofrecer ningún piloto (oleada 3). Borrador: `negocio/ALIANZA-AGENTE-ADUANAL.md`. Nada se envía sin su OK.
+- [ ] **Aprobar precios** (piloto 1.500-3.000, implementación, uso por documento, soporte, pago 50/50) y los valores por defecto de la calculadora. Todo es inferencia.
+- [ ] Revisar con un abogado el acuerdo de confidencialidad y tratamiento de datos (`negocio/piloto/ACUERDO-CONFIDENCIALIDAD-Y-DATOS.md`) para EE. UU., México y RD.
+- [ ] Aprobar y enviar (él) los borradores de `negocio/PROSPECCION.md`; publicar (él) los textos de `negocio/TEXTOS-PLATAFORMAS.md` en Upwork y Contra.
+- [ ] Crear el producto del piloto en Creem.
+- [ ] Verificar CAAAREM (su sitio falló por TLS) y buscar el sitio oficial de la asociación dominicana de agentes de aduanas.
+- [ ] Confirmar el art. 178 de la Ley Aduanera en el DOF o en diputados.gob.mx (solo se abrió una fuente secundaria).
+- [ ] Llenar `negocio/CRM.csv` con prospectos de directorios públicos.
+- [ ] Activar el CI (`docs/ci/pruebas.yml`; el token de `gh` no tiene permiso `workflow`).
+- [ ] KPI: 2 pilotos pagados a 90 días desde tener socio; si no hay ninguno a los 120 días, archivar N10.
