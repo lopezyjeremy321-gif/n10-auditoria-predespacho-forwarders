@@ -8,5 +8,5 @@
 - [ ] Verificar CAAAREM (su sitio falló por TLS) y buscar el sitio oficial de la asociación dominicana de agentes de aduanas.
 - [ ] Confirmar el art. 178 de la Ley Aduanera en el DOF o en diputados.gob.mx (solo se abrió una fuente secundaria).
 - [ ] Llenar `negocio/CRM.csv` con prospectos de directorios públicos.
-- [ ] Activar el CI (`docs/ci/pruebas.yml`; el token de `gh` no tiene permiso `workflow`).
+- [x] Activar el CI (`docs/ci/pruebas.yml`; el token de `gh` no tiene permiso `workflow`). — **Hecho 2026-12-03**: workflow en `.github/workflows/`, primera ejecución en verde.
 - [ ] KPI: 2 pilotos pagados a 90 días desde tener socio; si no hay ninguno a los 120 días, archivar N10.
