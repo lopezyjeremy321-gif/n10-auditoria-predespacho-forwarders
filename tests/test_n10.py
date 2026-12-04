@@ -24,8 +24,8 @@ def ratio(a, b):
     return (la + 0.05) / (lb + 0.05)
 
 
-PARES = {"texto": ("#161a22", "#fbf7ee"), "texto tarjeta": ("#161a22", "#ffffff"), "apagado": ("#4d5361", "#fbf7ee"), "apagado tarjeta": ("#4d5361", "#ffffff"), "acento": ("#0b6e4f", "#ffffff"),
-         "peligro": ("#9e1f1f", "#ffffff"), "enlace": ("#2f4f8f", "#fbf7ee"), "enlace tarjeta": ("#2f4f8f", "#ffffff"), "héroe": ("#f4f1e8", "#14213d"), "héroe apagado": ("#c3cbe0", "#14213d"),
+PARES = {"texto": ("#161a22", "#f5f6f8"), "texto tarjeta": ("#161a22", "#ffffff"), "apagado": ("#4d5361", "#f5f6f8"), "apagado tarjeta": ("#4d5361", "#ffffff"), "acento": ("#0b6e4f", "#ffffff"),
+         "peligro": ("#9e1f1f", "#ffffff"), "enlace": ("#2f4f8f", "#f5f6f8"), "enlace tarjeta": ("#2f4f8f", "#ffffff"), "héroe": ("#f4f1e8", "#14213d"), "héroe apagado": ("#c3cbe0", "#14213d"),
          "botón": ("#14213d", "#f5b942"), "casilla": ("#14213d", "#fbf7ee"), "casilla número": ("#9e1f1f", "#fbf7ee"), "casilla texto": ("#3d4454", "#fbf7ee"), "casilla enlace": ("#2f4f8f", "#fbf7ee"),
          "oscuro texto": ("#eceae4", "#0b0f17"), "oscuro tarjeta": ("#eceae4", "#121826"), "oscuro apagado": ("#c2c8d6", "#121826"), "oscuro acento": ("#6fd9b0", "#121826"),
          "oscuro peligro": ("#ff9d9d", "#121826"), "oscuro enlace": ("#a9c3ff", "#0b0f17"), "oscuro enlace tarjeta": ("#a9c3ff", "#121826"), "oscuro héroe": ("#f4f1e8", "#080c14"),

@@ -51,18 +51,17 @@ ASOC = [("NCBFAA", "https://www.ncbfaa.org/", "U.S. national association of cust
         ("ADOZONA", "https://adozona.org/", "Dominican Association of Free Zones", "Asociación Dominicana de Zonas Francas")]
 
 T = {
-    "en": {"path": "/trade-documents/", "other": "/es/documentos-comercio/", "ol": "Español", "title": "Pre-clearance document audit for forwarders and customs brokers",
-           "desc": "Commercial invoice, packing list, bill of lading and USMCA certification cross-checked before your broker files. English and Spanish, digital or scanned, every doubtful field reviewed by a person.",
-           "skip": "Skip to content", "tag": "N10 · Pre-clearance audit", "form": "Proof P7 · 150 fictitious shipments · measured",
-           "h1": "Catch the mismatches between invoice, packing list and B/L before your broker signs.",
-           "hero": "I read your shipment documents in English or Spanish, PDF or scan, cross-check them against each other and the USMCA minimum data elements, and send every mismatch or doubtful field to a person. I don't classify or certify origin: your licensed customs broker does.",
+    "en": {"path": "/trade-documents/", "other": "/es/documentos-comercio/", "ol": "Español", "title": "Pre-clearance document audit for forwarders | Jeiperd",
+           "desc": "Invoice, packing list, B/L and USMCA certificate cross-checked before your broker files, in English or Spanish. 30-day pilot from US$1,500. Book a call.",
+           "skip": "Skip to content", "tag": "N10 · Pre-clearance audit", "form": "P7 proof: 150 fictitious shipments, measured",
+           "h1": "Pre-clearance document audit for freight forwarders and customs brokers",
+           "hero": "Catch the mismatches between invoice, packing list and B/L before your broker signs. I read your shipment documents in English or Spanish, PDF or scan, cross-check them against each other and the USMCA minimum data elements, and send every mismatch or doubtful field to a person. I don't classify or certify origin: your licensed customs broker does.",
            "cta": "Run your numbers", "cta2": "Book 15 minutes",
            "boxes": [("juegos", "document sets", "{v}"), ("limpio", "field accuracy, digital", "{v} %"), ("escaneado", "field accuracy, scanned", "{v} %"),
                      ("det_escaneado", "seeded errors caught (scans)", "{v} %"), ("revision", "low-confidence fields sent to review", "{v} %"), ("silenciosos", "scanned fields wrong but auto-accepted", "{v} %")],
            "form_n": "Numbers from the public P7 demo (evaluation sets, fictitious data). Your pilot measures them on your documents.",
            "prob_h": "The problem", "prob": ["About 8% of shipping documents contain errors (FreightWaves).", "Someone on your team retypes and compares the same data across three or four documents, in two languages, often from blurry scans.",
-                                             "A mismatch found at the border means delays, storage, corrections and, in Mexico, fines that Customs Law art. 178 sets at 130-150% of the omitted taxes (secondary source; confirm your case with your broker).",
-                                             "Vendor case: billing days dropped from 9 to 3 with document automation (Hyperscience) [vendor figure, not independently verified]."],
+                                             "A mismatch found at the border means delays, storage, corrections and, in Mexico, fines that Customs Law art. 178 sets at 130-150% of the omitted taxes (secondary source; confirm your case with your broker)."],
            "how_h": "How it works", "how": ["Extraction: OCR (Tesseract, runs locally) and a per-document schema; every field gets a confidence score.",
                                              "Reconciliation: quantities, weights, packages, values, currency, parties, descriptions and HS codes across invoice, packing list, B/L and USMCA certification, with tolerances your broker sets.",
                                              "USMCA check: the 9 minimum data elements (Annex 5-A) and the blanket period. Flags gaps; never certifies.",
@@ -70,7 +69,7 @@ T = {
            "socio_h": "Only with a partner customs broker", "socio": "I only run pilots together with a licensed customs broker who sets the tolerances, reviews the exceptions and keeps the signature. If you don't have one in the loop, we start there.",
            "seg_h": "Data security", "seg": ["One isolated environment per client: yours (preferred) or a dedicated VM in the region you choose.", "OCR and extraction run locally; no cloud AI service unless named in the agreement.",
                                              "Encrypted in transit and at rest, named accounts, a log of every change.", "Pilot documents deleted within 10 days of the final report, with written confirmation."],
-           "pil_h": "30-day pilot", "pil": "100-300 of your past shipments, success metrics agreed and signed on day 0 (field accuracy for digital and scanned, mismatches caught, low-confidence fields reviewed, time saved), and a final report with the real numbers, including the ones that miss.",
+           "pil_h": "30-day pilot", "pil": "100-300 of your past shipments, success metrics agreed and signed on day 0 (field accuracy for digital and scanned, mismatches caught, low-confidence fields reviewed, time saved), and a final report with the measured numbers, including the ones that miss.",
            "price_h": "Prices", "prices": [("Pilot · 30 days", "US$1,500-3,000"), ("Implementation", "US$3,000-10,000"), ("Usage", "US$0.10-0.50 per document or a monthly volume plan"), ("Support", "monthly")],
            "price_n": "Opening prices to be validated with the first clients.",
            "roi_h": "Does it pay off for you?", "roi_p": "Change the numbers. Defaults are estimates except the 8% error rate (FreightWaves); the cost per error starts at 0 so the default only counts labor. Nothing is sent.",
@@ -88,18 +87,17 @@ T = {
                    ("What happens to our documents?", "They stay in an isolated environment, are encrypted, and are deleted at the end of the pilot with written confirmation."),
                    ("Does it use AI?", "The demo uses local OCR plus deterministic rules, no language model. If a client wants a model for unusual layouts, it is named in the agreement and its output still goes through the same review queue.")],
            "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)", "proof": "See the P7 demo"},
-    "es": {"path": "/es/documentos-comercio/", "other": "/trade-documents/", "ol": "English", "title": "Auditoría pre-despacho de documentos para forwarders y agentes aduanales",
-           "desc": "Factura comercial, lista de empaque, conocimiento de embarque y certificación T-MEC cruzados antes de que su agente aduanal firme. Español e inglés, digitales o escaneados, cada dato dudoso revisado por una persona.",
-           "skip": "Saltar al contenido", "tag": "N10 · Auditoría pre-despacho", "form": "Prueba P7 · 150 embarques ficticios · medido",
-           "h1": "Encuentre las diferencias entre factura, lista de empaque y conocimiento de embarque antes de que su agente aduanal firme.",
-           "hero": "Leo los documentos de sus embarques en español o inglés, en PDF o escaneados, los cruzo entre sí y con los elementos mínimos del T-MEC, y mando cada discrepancia o dato dudoso a una persona. No clasifico ni certifico origen: eso lo hace su agente aduanal licenciado.",
+    "es": {"path": "/es/documentos-comercio/", "other": "/trade-documents/", "ol": "English", "title": "Auditoría pre-despacho de documentos para forwarders",
+           "desc": "Factura, lista de empaque, B/L y T-MEC cruzados antes de que firme su agente aduanal, en español o inglés. Piloto desde US$1.500. Agende una llamada.",
+           "skip": "Saltar al contenido", "tag": "N10 · Auditoría pre-despacho", "form": "Prueba P7: 150 embarques ficticios, medidos",
+           "h1": "Auditoría pre-despacho de documentos para forwarders y agentes aduanales",
+           "hero": "Encuentre las diferencias entre factura, lista de empaque y conocimiento de embarque antes de que su agente aduanal firme. Leo los documentos de sus embarques en español o inglés, en PDF o escaneados, los cruzo entre sí y con los elementos mínimos del T-MEC, y mando cada discrepancia o dato dudoso a una persona. No clasifico ni certifico origen: eso lo hace su agente aduanal licenciado.",
            "cta": "Haga sus números", "cta2": "Agendar 15 minutos",
            "boxes": [("juegos", "juegos de documentos", "{v}"), ("limpio", "precisión por campo, digitales", "{v} %"), ("escaneado", "precisión por campo, escaneados", "{v} %"),
                      ("det_escaneado", "errores sembrados detectados (escaneados)", "{v} %"), ("revision", "campos de baja confianza enviados a revisión", "{v} %"), ("silenciosos", "campos escaneados mal leídos y aceptados solos", "{v} %")],
            "form_n": "Cifras de la demo pública P7 (juegos de evaluación, datos ficticios). Su piloto las mide con sus documentos.",
            "prob_h": "El problema", "prob": ["Cerca del 8 % de los documentos de envío tiene errores (FreightWaves).", "Alguien de su equipo vuelve a teclear y comparar los mismos datos en tres o cuatro documentos, en dos idiomas, a menudo desde escaneos borrosos.",
-                                             "Una diferencia descubierta en la frontera significa demoras, almacenaje, correcciones y, en México, multas que el art. 178 de la Ley Aduanera fija en 130-150 % de las contribuciones omitidas (fuente secundaria; confirme su caso con su agente aduanal).",
-                                             "Caso de proveedor: los días de facturación bajaron de 9 a 3 con automatización documental (Hyperscience) [cifra del proveedor, no verificada de forma independiente]."],
+                                             "Una diferencia descubierta en la frontera significa demoras, almacenaje, correcciones y, en México, multas que el art. 178 de la Ley Aduanera fija en 130-150 % de las contribuciones omitidas (fuente secundaria; confirme su caso con su agente aduanal)."],
            "how_h": "Cómo funciona", "how": ["Extracción: OCR (Tesseract, corre en local) y un esquema por tipo de documento; cada campo lleva su confianza.",
                                               "Conciliación: cantidades, pesos, bultos, valores, moneda, partes, descripciones y fracciones entre factura, lista de empaque, B/L y certificación T-MEC, con las tolerancias que fija su agente aduanal.",
                                               "Revisión T-MEC: los 9 elementos mínimos (Anexo 5-A) y el periodo general. Marca lo que falta; nunca certifica.",
@@ -107,7 +105,7 @@ T = {
            "socio_h": "Solo con un agente aduanal socio", "socio": "Solo hago pilotos junto con un agente aduanal licenciado que fija las tolerancias, revisa las excepciones y conserva la firma. Si no tiene uno en el proceso, empezamos por ahí.",
            "seg_h": "Seguridad de los datos", "seg": ["Un entorno aislado por cliente: el suyo (preferente) o una VM dedicada en la región que elija.", "El OCR y la extracción corren en local; ningún servicio de IA en la nube salvo que se nombre en el acuerdo.",
                                                      "Cifrado en tránsito y en reposo, cuentas nominales y registro de cada cambio.", "Los documentos del piloto se borran a más tardar 10 días después del informe final, con constancia escrita."],
-           "pil_h": "Piloto de 30 días", "pil": "Entre 100 y 300 embarques ya despachados, métricas de éxito acordadas y firmadas el día 0 (precisión por campo en digitales y escaneados, discrepancias detectadas, campos dudosos revisados, tiempo ahorrado) y un informe final con las cifras reales, también las que no se cumplan.",
+           "pil_h": "Piloto de 30 días", "pil": "Entre 100 y 300 embarques ya despachados, métricas de éxito acordadas y firmadas el día 0 (precisión por campo en digitales y escaneados, discrepancias detectadas, campos dudosos revisados, tiempo ahorrado) y un informe final con las cifras medidas, también las que no se cumplan.",
            "price_h": "Precios", "prices": [("Piloto · 30 días", "US$1.500-3.000"), ("Implementación", "US$3.000-10.000"), ("Uso", "US$0,10-0,50 por documento o plan mensual por volumen"), ("Soporte", "mensual")],
            "price_n": "Precios de apertura, a validar con los primeros clientes.",
            "roi_h": "¿Le sale a cuenta?", "roi_p": "Cambie los números. Los valores por defecto son estimaciones, salvo la tasa de error del 8 % (FreightWaves); el costo por error empieza en 0, así que por defecto solo cuenta la mano de obra. No se envía nada.",
@@ -157,7 +155,7 @@ def page(lang: str) -> str:
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["ol"]}</a></div>
-<div class="hero"><div><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p><p class="acciones"><a class="cta" href="#roi-h">{t["cta"]}</a><a class="cta sec" href="{CAL}">{t["cta2"]}</a></p></div>
+<div class="hero"><div><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p><p class="acciones"><a class="cta" href="#roi-h">{t["cta"]}</a><a href="{CAL}">{t["cta2"]}</a></p></div>
 <div class="formulario" role="group" aria-labelledby="form-t"><p id="form-t" class="form-t">{E(t["form"])}</p><div class="casillas">{cajas}</div><p class="form-n">{E(t["form_n"])} <a href="{P7}{"/es/" if es else "/"}">{t["proof"]}</a></p></div></div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-prob"><h2 id="h-prob">{t["prob_h"]}</h2><ul class="note">{lista(t["prob"])}</ul>

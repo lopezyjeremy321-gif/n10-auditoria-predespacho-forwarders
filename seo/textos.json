@@ -1,18 +1,18 @@
 {
   "/trade-documents/": {
-    "title": "Pre-clearance document audit for freight forwarders",
-    "description": "Invoice, packing list, bill of lading and USMCA certificate cross-checked before your broker files, in English or Spanish. 30-day pilot from US$1,500."
+    "title": "Pre-clearance document audit for forwarders | Jeiperd",
+    "description": "Invoice, packing list, B/L and USMCA certificate cross-checked before your broker files, in English or Spanish. 30-day pilot from US$1,500. Book a call."
   },
   "/es/documentos-comercio/": {
     "title": "Auditoría pre-despacho de documentos para forwarders",
-    "description": "Factura, lista de empaque, conocimiento de embarque y certificación T-MEC cruzados antes de que firme su agente aduanal. Piloto de 30 días desde US$1.500."
+    "description": "Factura, lista de empaque, B/L y T-MEC cruzados antes de que firme su agente aduanal, en español o inglés. Piloto desde US$1.500. Agende una llamada."
   },
   "/": {
-    "title": "Pre-clearance document audit for freight forwarders",
-    "description": "Invoice, packing list, bill of lading and USMCA certificate cross-checked before your broker files, in English or Spanish. 30-day pilot from US$1,500."
+    "title": "Pre-clearance document audit for forwarders | Jeiperd",
+    "description": "Invoice, packing list, B/L and USMCA certificate cross-checked before your broker files, in English or Spanish. 30-day pilot from US$1,500. Book a call."
   },
   "/es/": {
     "title": "Auditoría pre-despacho de documentos para forwarders",
-    "description": "Factura, lista de empaque, conocimiento de embarque y certificación T-MEC cruzados antes de que firme su agente aduanal. Piloto de 30 días desde US$1.500."
+    "description": "Factura, lista de empaque, B/L y T-MEC cruzados antes de que firme su agente aduanal, en español o inglés. Piloto desde US$1.500. Agende una llamada."
   }
 }
