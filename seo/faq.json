@@ -1,18 +1,406 @@
 {
   "/": [
-    {"q": "How much does a pre-clearance shipment document audit cost for a freight forwarder or customs broker?", "a": "The 30-day pilot is US$1,500-3,000, implementation is US$3,000-10,000 and usage is US$0.10-0.50 per document or a monthly volume plan, plus monthly support. These are opening prices to be validated with the first clients."},
-    {"q": "What does the 30-day document audit pilot include, and how many shipments do I need to send?", "a": "The pilot runs on 100-300 of your past shipments, with success metrics agreed and signed on day 0. It ends with a final report showing the real numbers, including the ones that miss."},
-    {"q": "Which fields are cross-checked between the commercial invoice, packing list, B/L and USMCA paperwork?", "a": "Quantities, weights, packages, values, currency, parties, descriptions and HS codes, with tolerances your broker sets. The USMCA paperwork is also checked for the 9 minimum data elements and the blanket period."},
-    {"q": "Can a document audit read scanned shipping documents in both English and Spanish?", "a": "Yes, it reads English or Spanish documents, PDF or scan. In the public P7 demo with fictitious shipments, field accuracy was 99.6% on digital documents and 96.9% on scans, and 100% of low-confidence fields went to human review."},
-    {"q": "Do I need a licensed customs broker involved before starting a pre-clearance audit pilot?", "a": "Yes. Pilots only run together with a licensed customs broker who sets the tolerances, reviews the exceptions and keeps the signature; if you don't have one in the loop, we start there."},
-    {"q": "Can the flagged mismatches be exported into my customs broker's system?", "a": "Yes. After the risk-ordered review queue, where each field is approved, corrected or escalated and logged, results export to CSV, JSON or a flat file for your broker's system."}
+    {
+      "q": "How much does a pre-clearance shipment document audit cost for a freight forwarder or customs broker?",
+      "a": "The 30-day pilot is US$1,500-3,000, implementation is US$3,000-10,000 and usage is US$0.10-0.50 per document or a monthly volume plan, plus monthly support. These are opening prices to be validated with the first clients."
+    },
+    {
+      "q": "What does the 30-day document audit pilot include, and how many shipments do I need to send?",
+      "a": "The pilot runs on 100-300 of your past shipments, with success metrics agreed and signed on day 0. It ends with a final report showing the real numbers, including the ones that miss."
+    },
+    {
+      "q": "Which fields are cross-checked between the commercial invoice, packing list, B/L and USMCA paperwork?",
+      "a": "Quantities, weights, packages, values, currency, parties, descriptions and HS codes, with tolerances your broker sets. The USMCA paperwork is also checked for the 9 minimum data elements and the blanket period."
+    },
+    {
+      "q": "Can a document audit read scanned shipping documents in both English and Spanish?",
+      "a": "Yes, it reads English or Spanish documents, PDF or scan. In the public P7 demo with fictitious shipments, field accuracy was 99.6% on digital documents and 96.9% on scans, and 100% of low-confidence fields went to human review."
+    },
+    {
+      "q": "Do I need a licensed customs broker involved before starting a pre-clearance audit pilot?",
+      "a": "Yes. Pilots only run together with a licensed customs broker who sets the tolerances, reviews the exceptions and keeps the signature; if you don't have one in the loop, we start there."
+    },
+    {
+      "q": "Can the flagged mismatches be exported into my customs broker's system?",
+      "a": "Yes. After the risk-ordered review queue, where each field is approved, corrected or escalated and logged, results export to CSV, JSON or a flat file for your broker's system."
+    },
+    {
+      "q": "What do I need to have ready before a 30-day shipment document audit pilot can start?",
+      "a": "A signed confidentiality and data processing agreement, a partner customs broker who agrees in writing to review exceptions, a sample of 100 to 300 past shipments, a secure delivery channel and a contact person with about 2 hours a week."
+    },
+    {
+      "q": "Should the pilot use shipments that already cleared customs or live ones?",
+      "a": "Past, already cleared shipments, ideally ones where the final corrected values are known, so the results can be measured against the truth."
+    },
+    {
+      "q": "Can I email the shipment documents for the pilot as attachments?",
+      "a": "No. Documents arrive through your own encrypted folder or an SFTP in your environment, never as email attachments."
+    },
+    {
+      "q": "What happens week by week during a 30-day document audit pilot?",
+      "a": "Week 0: agreement, sample and tolerances set with the broker. Week 1: templates for your 5 most frequent issuers and a first run on 50 sets. Weeks 2 and 3: the rest of the sample and timing. Week 4: final report and deletion."
+    },
+    {
+      "q": "Which success metrics are agreed on day 0 of the pilot?",
+      "a": "Field accuracy for digital and scanned documents, mismatches caught that the broker confirmed, low-confidence fields sent to review, and time saved. False alarms are reported with examples."
+    },
+    {
+      "q": "What targets are proposed for field accuracy in the pilot?",
+      "a": "The draft plan proposes at least 97% on digital documents and 90% on scans, 90% of confirmed mismatches caught and 100% of low-confidence fields reviewed. The final targets are agreed and signed with you."
+    },
+    {
+      "q": "What if the pilot misses the targets we agreed on?",
+      "a": "The final report says so with the real numbers, including the ones that miss, plus what didn't work, such as handwritten fields or stamps over text."
+    },
+    {
+      "q": "What does the final pilot report contain?",
+      "a": "A five-line summary, the method, results per field, mismatches with false alarms, what didn't work, a recommendation to implement, extend or stop with recalculated ROI, and the deletion record."
+    },
+    {
+      "q": "How is time saved measured during the document audit pilot?",
+      "a": "Minutes spent typing and checking are timed on 20 document sets before, then compared with the minutes spent in the review queue."
+    },
+    {
+      "q": "Does the system file entries with CBP or transmit a pedimento to Mexican customs?",
+      "a": "No. Nothing is transmitted to customs from the system: no CBP 7501 entries, pedimentos or DUA. It prepares the review; your broker files."
+    },
+    {
+      "q": "Does the pre-clearance audit classify goods under the HS code for me?",
+      "a": "No, it doesn't do legal tariff classification. It checks that the HS codes match across documents, and any classification suggestion is support that your broker confirms."
+    },
+    {
+      "q": "What are the 9 minimum data elements of a USMCA certification of origin?",
+      "a": "Certifier, exporter, producer and importer details, description and HS classification of the goods, origin criterion, blanket period if used, and an authorized signature with date, as set out in Annex 5-A. Your broker confirms how they apply."
+    },
+    {
+      "q": "Is there an official form for the USMCA certification of origin?",
+      "a": "No, USMCA doesn't require a set form; the certification can go on an invoice or another document as long as it has the minimum data elements. That is why the audit checks the elements, not a layout."
+    },
+    {
+      "q": "What is the blanket period on a USMCA certification, and what does the audit check?",
+      "a": "It lets one certification cover several shipments of identical goods over a period of up to 12 months. The audit flags a missing period or shipments that fall outside it."
+    },
+    {
+      "q": "Who sets the tolerances for weights and values in the document cross-check?",
+      "a": "Your customs broker, at the start of the pilot: how much weight or value difference is acceptable and how party names should match."
+    },
+    {
+      "q": "How does the system decide which fields go to human review?",
+      "a": "Every extracted field gets a confidence score. Fields under the threshold, which is calibrated on the first 50 document sets, go to the review queue along with every mismatch."
+    },
+    {
+      "q": "What does the review queue log when someone corrects a field?",
+      "a": "Who made the decision, when, and the previous value, for every approval, correction or escalation."
+    },
+    {
+      "q": "What OCR does the document audit use, and does it send my files to the cloud?",
+      "a": "Tesseract OCR running locally, with a schema per document type. No cloud AI or OCR service is used unless it is named in the agreement."
+    },
+    {
+      "q": "Where does the document audit software run for my company?",
+      "a": "In one isolated environment per client: on your own server or VM (preferred), or on a dedicated VM in the region you choose. Two clients' documents never share a database, folder or backup."
+    },
+    {
+      "q": "When are our shipment documents deleted after the pilot?",
+      "a": "Within 10 days of the final report, with written confirmation of the deletion."
+    },
+    {
+      "q": "Who keeps the 5-year USMCA records if you process our documents?",
+      "a": "You do. The records USMCA requires are kept in your own archive; the provider is not your record keeper."
+    },
+    {
+      "q": "Are our shipment documents used to train AI models?",
+      "a": "No. Your documents aren't used to train third-party models and aren't published, even anonymized, without written permission."
+    },
+    {
+      "q": "What happens if there is a data security incident with our documents?",
+      "a": "You are notified within 48 hours of the provider becoming aware of it."
+    },
+    {
+      "q": "Shipping documents include names and signatures. How is that personal data handled?",
+      "a": "It is treated as personal data under the law that applies, for example Law 172-13 in the Dominican Republic or Mexico's private-sector data protection law, and only processed on your written instructions. This is not legal advice."
+    },
+    {
+      "q": "What does 0.4% of scanned fields wrong but auto-accepted mean in the P7 demo?",
+      "a": "It is the share of fields on scans that were read wrong yet passed with enough confidence to skip review. It is the number to watch, because those errors don't reach a person."
+    },
+    {
+      "q": "How many seeded errors did the P7 demo catch on scanned documents?",
+      "a": "98.9% of the errors deliberately seeded into the 150 fictitious document sets were caught on scans. Your pilot measures this on your own documents."
+    },
+    {
+      "q": "Are the P7 demo shipments real client data?",
+      "a": "No. P7 is a public demo built on 150 fictitious shipments; its numbers come from evaluation sets, not from a client."
+    },
+    {
+      "q": "How common are errors in shipping documents?",
+      "a": "FreightWaves reports that about 8% of shipping documents contain errors. Your own rate is one of the things a pilot measures."
+    },
+    {
+      "q": "What fines can a document mismatch cause at Mexican customs?",
+      "a": "A secondary source cites Customs Law art. 178 with fines of 130% to 150% of the omitted taxes. Confirm your specific case with your customs broker; this is not legal advice."
+    },
+    {
+      "q": "How can I estimate if a pre-clearance audit pays off for my volume?",
+      "a": "Use the calculator on the page: enter documents per month, minutes per document, hourly cost, error rate and prices, and it shows hours saved, net per month and pilot payback. Nothing is sent."
+    },
+    {
+      "q": "Why does the ROI calculator start the cost per error at zero?",
+      "a": "So the default result counts only labor savings and doesn't inflate the case. If you know what an error costs you in storage, delays or fines, enter it."
+    },
+    {
+      "q": "Who is the pre-clearance document audit built for?",
+      "a": "Mid-size forwarders and customs brokers in Miami, Houston and Laredo, exporters in Mexico and Dominican free zones, and anyone handling mixed English and Spanish shipment documents."
+    },
+    {
+      "q": "Are you affiliated with NCBFAA or other customs broker associations?",
+      "a": "No. NCBFAA, FCBF, HCBFFA, LLUSCBA and ADOZONA are listed on the page only for market context, with no affiliation."
+    },
+    {
+      "q": "I'm a licensed customs broker. How would a partnership on these pilots work?",
+      "a": "You set the tolerances and review the exceptions, keep the signature and bill your review directly to the client at your rate. The client pays for the pilot; a proposal for brokers is published on the page."
+    },
+    {
+      "q": "Can the audit handle documents from my suppliers' own invoice templates?",
+      "a": "Yes, that is part of week 1: templates are set up for your 5 most frequent document issuers before the first run. Unusual or handwritten layouts are reported in the final report with their numbers."
+    },
+    {
+      "q": "What is a packing list versus a commercial invoice, and why cross-check them?",
+      "a": "The commercial invoice states what was sold, at what value and in what currency; the packing list states how it is packed, with packages and weights. Quantities and descriptions should match, and when they don't, customs may ask why."
+    },
+    {
+      "q": "Why compare the bill of lading against the invoice and packing list?",
+      "a": "The B/L records the parties, packages and weights the carrier received. If they differ from the invoice or packing list, the mismatch can surface at the border as a delay or correction."
+    },
+    {
+      "q": "How do I pay for the implementation after a successful pilot?",
+      "a": "Implementation is quoted at US$3,000 to US$10,000, then usage of US$0.10 to US$0.50 per document or a monthly volume plan, plus monthly support. These are opening prices to be validated with the first clients."
+    },
+    {
+      "q": "Is the audit worth it if we already have someone checking documents by hand?",
+      "a": "That's the case it is built for: instead of retyping and comparing the same data across 3 or 4 documents, that person reviews only the mismatches and doubtful fields in a queue."
+    },
+    {
+      "q": "What is not yet built in the demo that a production deployment needs?",
+      "a": "Per-person account login, a database with per-client encryption, tested backups and a tamper-proof audit log. The demo stores reviewer data in the browser."
+    },
+    {
+      "q": "Do you work in Spanish with Mexican and Dominican clients?",
+      "a": "Yes. The service, the page and the documents are in Spanish and English, and I'm based in the Dominican Republic on UTC-4."
+    },
+    {
+      "q": "Can I try the document audit demo before booking a call?",
+      "a": "Yes. The public P7 demo is linked from the page, with its code and its real numbers on fictitious shipments."
+    },
+    {
+      "q": "Does the audit flag a currency mismatch between the invoice and other documents?",
+      "a": "Yes. Currency is one of the cross-checked fields along with values, so a different currency between documents goes to the review queue."
+    },
+    {
+      "q": "Who signs the pilot's confidentiality and data agreement, and is it final?",
+      "a": "You and the provider sign it; the partner broker signs their own agreement with you. It is a draft that a lawyer in your jurisdiction should review first; it is not legal advice."
+    }
   ],
   "/es/": [
-    {"q": "¿Cuánto cuesta una auditoría pre-despacho de documentos de embarque para un forwarder o agente aduanal?", "a": "El piloto de 30 días cuesta US$1.500-3.000, la implementación US$3.000-10.000 y el uso US$0,10-0,50 por documento o un plan mensual por volumen, más soporte mensual. Son precios de apertura, a validar con los primeros clientes."},
-    {"q": "¿Qué incluye el piloto de 30 días de auditoría documental y cuántos embarques tengo que enviar?", "a": "El piloto usa entre 100 y 300 embarques ya despachados, con métricas de éxito acordadas y firmadas el día 0. Termina con un informe final con las cifras reales, también las que no se cumplan."},
-    {"q": "¿Qué datos se cruzan entre la factura comercial, la lista de empaque, el B/L y la documentación T-MEC?", "a": "Cantidades, pesos, bultos, valores, moneda, partes, descripciones y fracciones, con las tolerancias que fija su agente aduanal. En la documentación T-MEC se revisan además los 9 elementos mínimos y el periodo general."},
-    {"q": "¿La auditoría puede leer documentos de embarque escaneados en español y en inglés?", "a": "Sí, lee documentos en español o inglés, en PDF o escaneados. En la demo pública P7 con embarques ficticios, la precisión por campo fue de 99,6 % en digitales y 96,9 % en escaneados, y el 100 % de los campos de baja confianza fue a revisión humana."},
-    {"q": "¿Necesito un agente aduanal licenciado para empezar un piloto de auditoría pre-despacho?", "a": "Sí. Solo hago pilotos junto con un agente aduanal licenciado que fija las tolerancias, revisa las excepciones y conserva la firma; si no tiene uno en el proceso, empezamos por ahí."},
-    {"q": "¿Las discrepancias marcadas se pueden exportar al sistema de mi agente aduanal?", "a": "Sí. Tras la cola de revisión ordenada por riesgo, donde cada campo se aprueba, corrige o escala y queda registrado, se exporta a CSV, JSON o archivo plano para el sistema de su agente."}
+    {
+      "q": "¿Cuánto cuesta una auditoría pre-despacho de documentos de embarque para un forwarder o agente aduanal?",
+      "a": "El piloto de 30 días cuesta US$1.500-3.000, la implementación US$3.000-10.000 y el uso US$0,10-0,50 por documento o un plan mensual por volumen, más soporte mensual. Son precios de apertura, a validar con los primeros clientes."
+    },
+    {
+      "q": "¿Qué incluye el piloto de 30 días de auditoría documental y cuántos embarques tengo que enviar?",
+      "a": "El piloto usa entre 100 y 300 embarques ya despachados, con métricas de éxito acordadas y firmadas el día 0. Termina con un informe final con las cifras reales, también las que no se cumplan."
+    },
+    {
+      "q": "¿Qué datos se cruzan entre la factura comercial, la lista de empaque, el B/L y la documentación T-MEC?",
+      "a": "Cantidades, pesos, bultos, valores, moneda, partes, descripciones y fracciones, con las tolerancias que fija su agente aduanal. En la documentación T-MEC se revisan además los 9 elementos mínimos y el periodo general."
+    },
+    {
+      "q": "¿La auditoría puede leer documentos de embarque escaneados en español y en inglés?",
+      "a": "Sí, lee documentos en español o inglés, en PDF o escaneados. En la demo pública P7 con embarques ficticios, la precisión por campo fue de 99,6 % en digitales y 96,9 % en escaneados, y el 100 % de los campos de baja confianza fue a revisión humana."
+    },
+    {
+      "q": "¿Necesito un agente aduanal licenciado para empezar un piloto de auditoría pre-despacho?",
+      "a": "Sí. Solo hago pilotos junto con un agente aduanal licenciado que fija las tolerancias, revisa las excepciones y conserva la firma; si no tiene uno en el proceso, empezamos por ahí."
+    },
+    {
+      "q": "¿Las discrepancias marcadas se pueden exportar al sistema de mi agente aduanal?",
+      "a": "Sí. Tras la cola de revisión ordenada por riesgo, donde cada campo se aprueba, corrige o escala y queda registrado, se exporta a CSV, JSON o archivo plano para el sistema de su agente."
+    },
+    {
+      "q": "¿Qué tengo que tener listo antes de empezar un piloto de 30 días de auditoría de documentos de embarque?",
+      "a": "Un acuerdo de confidencialidad y tratamiento de datos firmado, un agente aduanal socio que acepte por escrito revisar excepciones, una muestra de 100 a 300 embarques ya despachados, un canal seguro de entrega y una persona de contacto con unas 2 horas por semana."
+    },
+    {
+      "q": "¿El piloto debe usar embarques ya despachados o embarques en curso?",
+      "a": "Embarques históricos ya despachados, de preferencia con la corrección final conocida, para medir los resultados contra el valor real."
+    },
+    {
+      "q": "¿Puedo enviar por correo los documentos de embarque del piloto como adjuntos?",
+      "a": "No. Los documentos llegan por una carpeta cifrada suya o por SFTP en su entorno, nunca como adjuntos de correo."
+    },
+    {
+      "q": "¿Qué pasa semana a semana en un piloto de 30 días de auditoría documental?",
+      "a": "Semana 0: acuerdo, muestra y tolerancias con el agente. Semana 1: plantillas de sus 5 emisores más frecuentes y primera corrida con 50 juegos. Semanas 2 y 3: el resto de la muestra y medición de tiempos. Semana 4: informe final y borrado."
+    },
+    {
+      "q": "¿Qué métricas de éxito se acuerdan el día 0 del piloto?",
+      "a": "Precisión por campo en documentos digitales y escaneados, discrepancias detectadas que confirmó el agente, campos dudosos enviados a revisión y tiempo ahorrado. Las falsas alarmas se informan con ejemplos."
+    },
+    {
+      "q": "¿Qué metas se proponen para la precisión por campo en el piloto?",
+      "a": "El plan en borrador propone al menos 97 % en documentos digitales y 90 % en escaneados, 90 % de las discrepancias confirmadas detectadas y 100 % de campos dudosos revisados. Las metas finales se acuerdan y firman con usted."
+    },
+    {
+      "q": "¿Qué pasa si el piloto no llega a las metas que acordamos?",
+      "a": "El informe final lo dice con las cifras reales, también las que no se cumplen, más lo que no funcionó, como campos manuscritos o sellos sobre el texto."
+    },
+    {
+      "q": "¿Qué contiene el informe final del piloto?",
+      "a": "Un resumen de cinco líneas, el método, resultados por campo, discrepancias con falsas alarmas, lo que no funcionó, una recomendación de implementar, ampliar o no seguir con el ROI recalculado, y la constancia de borrado."
+    },
+    {
+      "q": "¿Cómo se mide el tiempo ahorrado durante el piloto de auditoría documental?",
+      "a": "Se cronometran los minutos de digitación y cotejo en 20 juegos de documentos antes, y se comparan con los minutos de revisión en la cola."
+    },
+    {
+      "q": "¿El sistema transmite entradas a CBP o pedimentos a la aduana mexicana?",
+      "a": "No. Nada se transmite a la aduana desde el sistema: ni entradas CBP 7501, ni pedimentos, ni DUA. Prepara la revisión; su agente hace el trámite."
+    },
+    {
+      "q": "¿La auditoría pre-despacho clasifica mis mercancías en la fracción arancelaria?",
+      "a": "No, no hace clasificación arancelaria legal. Revisa que las fracciones coincidan entre documentos, y cualquier sugerencia de clasificación es solo apoyo que confirma su agente aduanal."
+    },
+    {
+      "q": "¿Cuáles son los 9 elementos mínimos de la certificación de origen del T-MEC?",
+      "a": "Datos de quien firma la certificación y del exportador, productor e importador, descripción y fracción de la mercancía, criterio de origen, periodo general si se usa, y firma autorizada con fecha, según el Anexo 5-A. Su agente confirma cómo aplican."
+    },
+    {
+      "q": "¿Hay un formato oficial para la certificación de origen del T-MEC?",
+      "a": "No, el T-MEC no exige un formato fijo; la certificación puede ir en la factura u otro documento si tiene los elementos mínimos. Por eso la auditoría revisa los elementos y no un diseño."
+    },
+    {
+      "q": "¿Qué es el periodo general de una certificación T-MEC y qué revisa la auditoría?",
+      "a": "Permite que una sola certificación cubra varios embarques de mercancías idénticas durante un periodo de hasta 12 meses. La auditoría marca si falta el periodo o si un embarque queda fuera de él."
+    },
+    {
+      "q": "¿Quién fija las tolerancias de pesos y valores en el cruce de documentos?",
+      "a": "Su agente aduanal, al inicio del piloto: cuánta diferencia de peso o de valor se acepta y cómo deben coincidir los nombres de las partes."
+    },
+    {
+      "q": "¿Cómo decide el sistema qué campos van a revisión humana?",
+      "a": "Cada campo extraído recibe una puntuación de confianza. Los que quedan bajo el umbral, calibrado con los primeros 50 juegos, van a la cola de revisión junto con cada discrepancia."
+    },
+    {
+      "q": "¿Qué registra la cola de revisión cuando alguien corrige un campo?",
+      "a": "Quién tomó la decisión, cuándo y el valor anterior, en cada aprobación, corrección o escalamiento."
+    },
+    {
+      "q": "¿Qué OCR usa la auditoría documental y envía mis archivos a la nube?",
+      "a": "OCR Tesseract corriendo en local, con un esquema por tipo de documento. No se usa ningún servicio de IA ni de OCR en la nube salvo que se nombre en el acuerdo."
+    },
+    {
+      "q": "¿Dónde corre el software de auditoría documental para mi empresa?",
+      "a": "En un entorno aislado por cliente: en su propio servidor o VM (preferido) o en una VM dedicada en la región que elija. Los documentos de dos clientes nunca comparten base, carpeta ni respaldo."
+    },
+    {
+      "q": "¿Cuándo se borran nuestros documentos de embarque después del piloto?",
+      "a": "Dentro de los 10 días siguientes al informe final, con constancia escrita del borrado."
+    },
+    {
+      "q": "¿Quién guarda los registros de 5 años del T-MEC si ustedes procesan nuestros documentos?",
+      "a": "Usted. Los registros que exige el T-MEC se conservan en su propio archivo; el proveedor no es su archivo."
+    },
+    {
+      "q": "¿Nuestros documentos de embarque se usan para entrenar modelos de IA?",
+      "a": "No. Sus documentos no se usan para entrenar modelos de terceros ni se publican, ni siquiera anonimizados, sin permiso escrito."
+    },
+    {
+      "q": "¿Qué pasa si hay un incidente de seguridad con nuestros documentos?",
+      "a": "Se le avisa en un máximo de 48 horas desde que el proveedor tenga conocimiento."
+    },
+    {
+      "q": "Los documentos de embarque tienen nombres y firmas. ¿Cómo se tratan esos datos personales?",
+      "a": "Se tratan como datos personales según la ley aplicable, por ejemplo la Ley 172-13 en República Dominicana o la ley mexicana de datos en posesión de particulares, y solo según sus instrucciones escritas. Esto no es asesoría legal."
+    },
+    {
+      "q": "¿Qué significa el 0,4 % de campos escaneados erróneos pero aceptados automáticamente en la demo P7?",
+      "a": "Es la proporción de campos en escaneados que se leyeron mal pero pasaron con confianza suficiente para saltarse la revisión. Es la cifra a vigilar, porque esos errores no llegan a una persona."
+    },
+    {
+      "q": "¿Cuántos errores sembrados detectó la demo P7 en documentos escaneados?",
+      "a": "En escaneados se detectó el 98,9 % de los errores sembrados a propósito en los 150 juegos ficticios. Su piloto lo mide con sus propios documentos."
+    },
+    {
+      "q": "¿Los embarques de la demo P7 son datos reales de clientes?",
+      "a": "No. P7 es una demo pública hecha con 150 embarques ficticios; sus cifras salen de conjuntos de evaluación, no de un cliente."
+    },
+    {
+      "q": "¿Qué tan comunes son los errores en los documentos de embarque?",
+      "a": "FreightWaves informa que cerca del 8 % de los documentos de embarque tienen errores. Su propia tasa es una de las cosas que mide el piloto."
+    },
+    {
+      "q": "¿Qué multas puede causar una discrepancia documental en la aduana mexicana?",
+      "a": "Una fuente secundaria cita el art. 178 de la Ley Aduanera con multas del 130 % al 150 % de las contribuciones omitidas. Confirme su caso con su agente aduanal; esto no es asesoría legal."
+    },
+    {
+      "q": "¿Cómo calculo si una auditoría pre-despacho compensa para mi volumen?",
+      "a": "Use la calculadora de la página: ponga documentos al mes, minutos por documento, costo por hora, tasa de error y precios, y le muestra horas ahorradas, neto mensual y recuperación del piloto. No se envía nada."
+    },
+    {
+      "q": "¿Por qué la calculadora de ROI empieza con el costo por error en cero?",
+      "a": "Para que el resultado por defecto cuente solo el ahorro de mano de obra y no infle el caso. Si sabe cuánto le cuesta un error en almacenaje, demoras o multas, póngalo."
+    },
+    {
+      "q": "¿Para quién está pensada la auditoría documental pre-despacho?",
+      "a": "Para forwarders y agentes aduanales medianos de Miami, Houston y Laredo, exportadores de México y de zonas francas dominicanas, y cualquiera que maneje documentos de embarque mezclados en inglés y español."
+    },
+    {
+      "q": "¿Tiene alguna afiliación con NCBFAA u otras asociaciones de agentes aduanales?",
+      "a": "No. NCBFAA, FCBF, HCBFFA, LLUSCBA y ADOZONA aparecen en la página solo como contexto del mercado, sin afiliación."
+    },
+    {
+      "q": "Soy agente aduanal con patente. ¿Cómo funcionaría una alianza en estos pilotos?",
+      "a": "Usted fija las tolerancias, revisa las excepciones, conserva la firma y factura su revisión directamente al cliente a su tarifa. El cliente paga el piloto; en la página hay una propuesta para agentes."
+    },
+    {
+      "q": "¿La auditoría puede leer las facturas con las plantillas propias de mis proveedores?",
+      "a": "Sí, es parte de la semana 1: se configuran plantillas para sus 5 emisores más frecuentes antes de la primera corrida. Los formatos raros o manuscritos se informan en el informe final con sus cifras."
+    },
+    {
+      "q": "¿Qué diferencia hay entre la lista de empaque y la factura comercial, y por qué cruzarlas?",
+      "a": "La factura comercial dice qué se vendió, a qué valor y en qué moneda; la lista de empaque dice cómo va empacado, con bultos y pesos. Cantidades y descripciones deben coincidir, y si no, la aduana puede preguntar por qué."
+    },
+    {
+      "q": "¿Por qué comparar el conocimiento de embarque con la factura y la lista de empaque?",
+      "a": "El B/L registra las partes, los bultos y los pesos que recibió el transportista. Si difieren de la factura o la lista de empaque, la discrepancia puede salir en la frontera como demora o corrección."
+    },
+    {
+      "q": "¿Cómo se paga la implementación después de un piloto que salió bien?",
+      "a": "La implementación se cotiza entre US$3.000 y US$10.000, y luego el uso de US$0,10 a US$0,50 por documento o un plan mensual por volumen, más soporte mensual. Son precios de apertura a validar con los primeros clientes."
+    },
+    {
+      "q": "¿Vale la pena la auditoría si ya tenemos a alguien revisando documentos a mano?",
+      "a": "Es justo el caso para el que está hecha: en lugar de volver a teclear y comparar los mismos datos en 3 o 4 documentos, esa persona revisa solo las discrepancias y los campos dudosos en una cola."
+    },
+    {
+      "q": "¿Qué falta en la demo que sí necesita un despliegue en producción?",
+      "a": "Inicio de sesión con cuentas por persona, una base de datos con cifrado por cliente, respaldos probados y un registro de auditoría inalterable. La demo guarda los datos de revisión en el navegador."
+    },
+    {
+      "q": "¿Trabaja en español con clientes de México y República Dominicana?",
+      "a": "Sí. El servicio, la página y los documentos están en español e inglés, y trabajo desde República Dominicana en UTC-4."
+    },
+    {
+      "q": "¿Puedo probar la demo de auditoría documental antes de agendar una llamada?",
+      "a": "Sí. La demo pública P7 está enlazada desde la página, con su código y sus cifras reales sobre embarques ficticios."
+    },
+    {
+      "q": "¿La auditoría detecta si la moneda de la factura no coincide con la de otros documentos?",
+      "a": "Sí. La moneda es uno de los campos que se cruzan junto con los valores, así que una moneda distinta entre documentos va a la cola de revisión."
+    },
+    {
+      "q": "¿Quién firma el acuerdo de confidencialidad y datos del piloto, y es definitivo?",
+      "a": "Lo firman usted y el proveedor; el agente aduanal socio firma su propio acuerdo con usted. Es un borrador que debe revisar antes un abogado de su jurisdicción; no es asesoría legal."
+    }
   ]
 }
