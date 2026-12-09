@@ -27,7 +27,7 @@
 | 11 | **FAO Comercio Integral y de Servicios (FAO Agencias Aduanales)** | MX Ciudad Juárez (también Manzanillo, El Paso, Los Ángeles) | https://faoagenciasaduanales.com/ | TEL (656) 627-0939 · página https://faoagenciasaduanales.com/contactanos.php | Su sitio: empresa familiar cuyo fundador obtuvo la **patente de agente aduanal en 1936**; **número actual no publicado** | Juárez–El Paso (maquila, T-MEC) y familiar; tamaño medio | https://faoagenciasaduanales.com/quienes_somos.php |
 | 12 | **SERVI-PORT** | MX Manzanillo | https://www.servi-port.com.mx/agencias-aduanales/manzanillo | comercializacion@servi-port.com.mx · 314 332 3000 · 800 400 7678 | Su sitio: patente registrada ante la AGA y **patente de respaldo**; **número no visto** | Ya da reportes en línea y avisos por correo en cada etapa; puerto de Manzanillo | https://www.servi-port.com.mx/agencias-aduanales/manzanillo |
 | 13 | **Grupo Gamas** | MX Nuevo Laredo (teléfono 867) con cobertura nacional y oficinas en EE. UU. | https://gamas.com.mx/ | customer.service@gamas.com.mx · 52 867 193 7575 | Se presenta como agencia aduanal; **número de patente no visto** | La más tecnológica en lo que publica (plataforma digital, KPI, automatización), pero **probablemente grande**: puede no contestar o ya tener su software | https://gamas.com.mx/ |
-| 14 | **Intertrans, SRL** | RD Santo Domingo | https://intertransdr.com/ | (809) 565-2171 · formulario en https://intertransdr.com/contacto | Directorio público de socios de la ADAA: Intertrans, SRL, persona jurídica, **resolución 460/96**. Su sitio: certificado OEA y BASC, desde 1983 | Forwarder con gestión aduanal y portal de clientes (rastreo de BL); conoce el lado forwarder y el lado aduana | https://intertransdr.com/ · https://adaa.do/directorio-de-socios/ |
+| 14 | **Intertrans, SRL** | RD Santo Domingo | https://intertransdr.com/ | (809) 565-2171 · formulario en https://intertransdr.com/contacto | Directorio público de socios de la ADAA: Intertrans, SRL, persona jurídica, **resolución 460/96**. Su sitio: dice tener OEA y BASC, desde 1983 | Forwarder con gestión aduanal y portal de clientes (rastreo de BL); conoce el lado forwarder y el lado aduana | https://intertransdr.com/ · https://adaa.do/directorio-de-socios/ |
 | 15 | **National Freight Service (NFS)** | RD Distrito Nacional | https://www.nfsdr.com/ | info@nfsdr.com · sales@nfsdr.com · 809-475-9090 · WhatsApp +1 829-605-0403 · formulario | Directorio público de socios de la ADAA: NFS, persona jurídica, **resolución 212-2019**. Su sitio no menciona licencia ni OEA | Logística con "gestión aduanal" y acceso de clientes por plataforma (Linbis): ya usa software | https://www.nfsdr.com/ · https://adaa.do/directorio-de-socios/ |
 
 ### Los 5 primeros (por encaje, tamaño y apertura a tecnología)
@@ -40,7 +40,7 @@
 ## Revisados y descartados
 - **Agencia Aduanal LG (Ciudad Juárez, https://www.agenciaaduanallg.com/):** patente propia (sin número), pero se enfoca en importar vehículos, no en T-MEC/maquila.
 - **IMX Servicios Aduanales (Juárez):** solo publica un correo de Gmail y se enfoca en vehículos.
-- **ACEX Manzanillo (https://www.acexmanzanillo.com/):** el certificado TLS de su sitio no es de confianza, así que no se abrió. Un buscador menciona la patente 3702, sin verificar.
+- **ACEX Manzanillo (https://www.acexmanzanillo.com/):** la cadena TLS de su sitio no es de confianza, así que no se abrió. Un buscador menciona la patente 3702, sin verificar.
 - **Agencia Aduanal Obregón (Tijuana, aa-obregon.com):** el sitio abre, pero no se vieron patente ni contacto claros.
 - **JOBCO Trade Services (Laredo, TX):** no se encontró sitio propio (solo directorios); Clutch bloqueó la lectura.
 - **Saenz Global Logistics (sgl-inc.com):** su sitio falló por TLS.
@@ -51,7 +51,7 @@
 ## Pendientes de PENDIENTES.md
 
 ### CAAAREM: verificado
-- **Sitio oficial:** https://www.caaarem.mx/ (también abre en https://caaarem.mx/). El 2026-12-08 respondió **200 con TLS válido** (el apretón de manos TLS terminó y se comprobó la revocación del certificado). El error de TLS del 2026-12-02 ya no ocurre.
+- **Sitio oficial:** https://www.caaarem.mx/ (también abre en https://caaarem.mx/). El 2026-12-08 respondió **200 con TLS válido** (el apretón de manos TLS terminó y se comprobó la revocación de la credencial TLS). El error de TLS del 2026-12-02 ya no ocurre.
 - **Qué dice:** Confederación de Asociaciones de Agentes Aduanales de la República Mexicana, con **38 asociaciones** afiliadas. Tiene una sección T-MEC (https://www.caaarem.mx/tmec/index.html), una página "Agentes Aduanales" y otra de herramientas tecnológicas (https://caaaremti.mx).
 - **Contacto institucional en su sitio:** servicedesk@caaarem.mx · +52 55 3300 7500 · WhatsApp +52 55 2728 7743.
 - **Directorio de agentes:** https://www.caaarem.mx/directorio/ dio **error 500**, así que no se pudo usar para verificar patentes.
