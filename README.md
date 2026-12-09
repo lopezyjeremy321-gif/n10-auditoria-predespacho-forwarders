@@ -1,5 +1,8 @@
 # N10 · Auditoría pre-despacho para forwarders y agentes aduanales
 
+> **¿Lo quieres hecho en tu negocio?** Este repositorio es la demo de un servicio de Jeiperd Solutions:
+> [Todos los servicios](https://jeiperd-servicios.vercel.app/es/todos-los-servicios/) · [English](https://jeiperd-servicios.vercel.app/all-services/)
+
 Negocio de Jeremy López (Jeiperd Solutions) sobre la prueba técnica **P7** ([demo](https://pp07-auditoria-predespacho.vercel.app/es/) · [código](https://github.com/lopezyjeremy321-gif/pp07-auditoria-predespacho)): leer y cruzar factura comercial, lista de empaque, conocimiento de embarque y certificación T-MEC antes de que el agente aduanal firme, con cada dato dudoso revisado por una persona. **No certifica origen, no clasifica, no sustituye al agente aduanal.**
 
 Página: https://n10-auditoria-predespacho-forwarders.vercel.app/es/documentos-comercio/ · English: https://n10-auditoria-predespacho-forwarders.vercel.app/trade-documents/
