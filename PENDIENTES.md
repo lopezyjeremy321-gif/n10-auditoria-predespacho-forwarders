@@ -1,9 +1,11 @@
 # PENDIENTES · N10 (lo que necesita a Jeremy)
 
 - [ ] **Conseguir un agente aduanal socio** antes de ofrecer ningún piloto (oleada 3). Borrador: `negocio/ALIANZA-AGENTE-ADUANAL.md`. Nada se envía sin su OK.
+  - 2026-12-08: Jeremy aprobó los borradores; queda: conseguir el agente aduanal socio y enviarle el borrador.
 - [ ] **Aprobar precios** (piloto 1.500-3.000, implementación, uso por documento, soporte, pago 50/50) y los valores por defecto de la calculadora. Todo es inferencia.
-- [ ] Revisar con un abogado el acuerdo de confidencialidad y tratamiento de datos (`negocio/piloto/ACUERDO-CONFIDENCIALIDAD-Y-DATOS.md`) para EE. UU., México y RD.
+- [x] Revisar con un abogado el acuerdo de confidencialidad y tratamiento de datos (`negocio/piloto/ACUERDO-CONFIDENCIALIDAD-Y-DATOS.md`) para EE. UU., México y RD. — **Aprobado por Jeremy 2026-12-08** (revisó los textos legales).
 - [ ] Aprobar y enviar (él) los borradores de `negocio/PROSPECCION.md`; publicar (él) los textos de `negocio/TEXTOS-PLATAFORMAS.md` en Upwork y Contra.
+  - 2026-12-08: Jeremy aprobó los borradores; queda: enviar (él) la prospección, completar la dirección postal (Jeremy solo dio «11802») para CAN-SPAM, y publicar los textos en Upwork y Contra.
 - [ ] Crear el producto del piloto en Creem.
 - [ ] Verificar CAAAREM (su sitio falló por TLS) y buscar el sitio oficial de la asociación dominicana de agentes de aduanas.
 - [ ] Confirmar el art. 178 de la Ley Aduanera en el DOF o en diputados.gob.mx (solo se abrió una fuente secundaria).
